@@ -1,0 +1,20 @@
+MessageId	EJkfcghfs-EFW91xdS8r6-DMxyhd@dropboxmail.com
+Created at:	8/5/2025, 9:45:39 PM GMT+5:30 ( Delivered after 3 sec )
+From:	Dropbox <notification@dropboxmail.com>
+To:	you@gmail.com
+Subject:	[Action Required] Your Dropbox Storage Is Almost Full
+SPF:	
+pass with IP 13.111.83.42
+Learn more
+DKIM:	
+pass with domain dropboxmail.com
+Learn more
+DMARC:	
+pass
+Learn more
+
+#	Delay	From *			To *	Protocol	Time received	
+0	2 sec	mail2.dropboxmail.com.	→	[Google]	mx.google.com	ESMTPS	8/5/2025, 9:45:41 PM GMT+5:30	
+1			→	[Google]	2002:a81:99c2::	SMTP	8/5/2025, 9:45:41 PM GMT+5:30	
+2	1 sec		→	[Google]	2002:a17:902:fa06:0:0:0:0	SMTP	8/5/2025, 9:45:42 PM GMT+5:30	
+Analyze another header
